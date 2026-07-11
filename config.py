@@ -11,6 +11,9 @@ CONSTANTS = {
         "PLANTBASED_URL": "https://www.aldi.co.uk/products/vegetarian-plant-based/k/1588161421881163",
         "RICEPASTA_URL": "https://www.aldi.co.uk/products/food-cupboard/rice-pasta-noodles/k/1588161416978053008",
         "CANNED_URL": "https://www.aldi.co.uk/products/food-cupboard/tins-cans-packets/k/1588161416978053012",
+        "NUTSANDSEEDS_URL": "https://www.aldi.co.uk/products/food-cupboard/seeds-nuts-dried-fruits/k/1588161416978053009",
+        "FRUITS_URL": "https://www.aldi.co.uk/products/fresh-food/fruit/k/1588161416978050001",
+        "VEGGIES_URL": "https://www.aldi.co.uk/products/fresh-food/vegetables/k/1588161416978050002",
         "mainSectionClassName": "product-listing-viewer",
         "productItemClassName": "product-grid__item",
         "productTitleClassName": "product-tile",
@@ -193,4 +196,7 @@ ALDI_CATEGORIES = [
     "PLANTBASED",
     "RICEPASTA",
     "CANNED",
+    "NUTSANDSEEDS",
+    "FRUITS",
+    "VEGGIES"
 ]

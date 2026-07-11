@@ -1,6 +1,9 @@
+import datetime
+import math
 from config import CONSTANTS
 from selenium.webdriver.common.by import By
-import datetime
+from classifier import localClassifyProduct, runOllamaModelForResponseBatch
+from utils import limitWords
 
 
 def aldiScraper(driver, groceryCategory=None, dbController=None):
@@ -34,7 +37,7 @@ def aldiScraper(driver, groceryCategory=None, dbController=None):
             By.XPATH, "//a[@data-test='last-page']"
         )
     except Exception as e:
-        print(f"Error finding last page element: {e.msg}")
+        print(f"ERR -- Error finding last page element: {e}")
         finalNavElement = navElement.find_elements(By.TAG_NAME, "a")[
             -2
         ]  # Fallback to second last link if 'last-page' not found
@@ -124,7 +127,7 @@ def aldiScraper(driver, groceryCategory=None, dbController=None):
                     # Good for diet but needs LLM reasons
                     productsList.append(productCapturedInfo)
             except Exception as e:
-                print(f"Error processing product: {e}")
+                print(f"ERR -- Error processing product: {e}")
                 continue
 
         productsDiscovered += intAllProductsOnPage
